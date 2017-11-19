@@ -27,6 +27,7 @@
 # Reservations
  * ReservationsFormContainer + ReservationForm
    * Route `/#/restaurants/:restaurantId`
+   * Route exact `/#`
    * State: `errors.reservationForm`
   
 # Restaurants
