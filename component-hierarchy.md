@@ -46,7 +46,7 @@
   * State: `favorites`
   * Components:
     * FavoritesIndexItem
-      * State: `favorites[:id]` `users[:id]``
+      * State: `favorites[:id]` `users[:id]`
 
 # Reviews
   * Route `/#/profile`
