@@ -53,6 +53,14 @@
 <td align="center">datetime</td>
 <td align="left">not null</td>
 </tr>
+
+<tr>
+<td align="left"><code>favorites_id</code></td>
+<td align="center">id</td>
+<td align="left">optional</td>
+</tr>
+
+
 </tbody>
 </table>
 
@@ -94,4 +102,24 @@
 |   head_count   | integer        |  not null|
 |   time_slot_id | integer        |  not null, foreign key|
 | date           | date            | not null |
+
+
+## `reviews `
+
+| column name    | data type     | details  |
+| ----------     | --------------|----------|
+|   id           | integer       |not null, primary key|  
+|   restaurant_id| integer      | not null, foreign key |
+|   user_id     | integer       |  not null, foreign key|
+|   head_count   | integer        |  not null|
+|   time_slot_id | integer        |  not null, foreign key|
+| date           | date            | not null |
+
+## `favorites`
+
+| column name    | data type     | details  |
+| ----------     | --------------|----------|
+|   id           | integer       |not null, primary key|  
+|   restaurant_id| integer      | not null, foreign key |
+|   user_id     | integer       |  not null, foreign key|
 
