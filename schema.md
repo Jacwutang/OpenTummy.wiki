@@ -31,7 +31,7 @@
 <tr>
 <td align="left"><code>img_url</code></td>
 <td align="center">string</td>
-<td align="left">not null</td>
+<td align="left">allow null</td>
 </tr>
 <tr>
 <td align="left"><code>password_digest</code></td>
