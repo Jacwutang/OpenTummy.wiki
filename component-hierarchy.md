@@ -20,27 +20,27 @@
   * State: reservations, restaurants
   * Components:
     * ReservationIndexItem
-      * State: `reservations[:id]`, `users[:id]`
+      * State: `reservations[:id]` `users[:id]`
 
 # Restaurants
   * Route `/#/profile`
   * State: restaurants
   * Components:
     * RestaurantsIndexItem
-      * State: `restaurants[:id]`, `users[:id]`
+      * State: `restaurants[:id]` `users[:id]`
 # Favorites
   * Route `/#/profile`
   * State: favorites
   * Components:
     * FavoritesIndexItem
-      * State: favorites[:id]`, `users[:id]`
+      * State: favorites[:id]` `users[:id]`
 
 # Reviews
   * Route `/#/profile`
   * State: 
   * Components:
     * ReservationIndexItem
-      * State: `reviews[:id]`, `users[:id]`
+      * State: `reviews[:id]` `users[:id]`
 
 
 
