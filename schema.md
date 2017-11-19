@@ -56,12 +56,12 @@
 </tbody>
 </table>
 
-## `Restaurants `
+## `restaurants `
 
-| column name    | data type   | details  |
-| ----------    | --------------|----------|
-|   id      | integer          |  not null, primary key        |  
-|               |               |          |
-|               |               |          |
-|               |               |          |
-     
+| column name    | data type     | details  |
+| ----------     | --------------|----------|
+|   id           | integer       |not null, primary key|  
+|   name         | string        |          |
+|   address      | string        |          |
+|   city         |               |          |
+|   state | string |    
