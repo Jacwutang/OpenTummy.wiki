@@ -76,6 +76,7 @@
 
 
 
+
 ## `reservations `
 
 | column name    | data type     | details  |
@@ -85,7 +86,7 @@
 |   user_id     | integer       |  not null, foreign key, indexed|
 |   head_count   | integer        |  not null|
 |  date          | date          | not null |
-| time_id        | integer      | not null |
+| time_slot      | datetime    | not null |
 | created_at     | datetime     | not null |
 | updated_at    | datetime | not null |
 
