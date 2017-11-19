@@ -1,13 +1,32 @@
 # React Component Hierarchy
 <hr/>
 
-Functional Component Hierarchy
+# Functional Component Hierarchy
 * Root
   * App
     * NavBar
-    * MainPage
+    * Reservation
     * Footer
     * SessionForm
+
+
+# NavBar
+*NavBar
+    * Components:
+      * SessionButtonsContainer + SessionButtons
+        * State: `session`
+* Reservation
+  * Components:
+    * 
+
+
+
+# Session
+* SessionFormContainer + SessionForm
+  * Route: `/#/login` and `/#/signup`
+  * State: `errors` and `loggedIn`
+     
+
 
 
    
