@@ -68,12 +68,21 @@
 | postal_code    | string        |  not null, api|
 |country         | string        |  not null, api|
 |price           | integer       | not null, api |
-|image_url       | string        |               |
+|image_url       | string        | not null, api |
 | max_people     | integer       | not null, api |
 | current_people | integer       | not null      |
 | num_times_booked| integer      | not null, api |
-| open_time_id   | integer       | not null, foreign key|
-|close_time_id   | integer       | not null, foreign key|
+| open_time_id   | integer       | not null|
+|close_time_id   | integer       | not null|
+
+## `times `
+
+| column name    | data type     | details  |
+| ----------     | --------------|----------|
+|   id           | integer       |not null, primary key|  
+|   restaurant_id| integer      | not null, foreign key |
+
+
 
 ## `reservations `
 
@@ -83,5 +92,6 @@
 |   restaurant_id| integer      | not null, foreign key |
 |   user_id     | integer       |  not null, foreign key|
 |   head_count   | integer        |  not null|
-|       | string        |  not null|
+|   time_slot_id | integer        |  not null|
+| date           | date            | not null |
 
