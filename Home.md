@@ -2,8 +2,8 @@ Welcome to the OpenTable wiki!
 
 # OpenTable Proposal
 
-+ [Component Hierarchy] (component-hierarchy)
-+ [MVP List] (mvp-list)
++ Component Hierarchy 
++ MVP List
 
 + Routes
 
