@@ -1,6 +1,6 @@
 Welcome to the OpenTable wiki!
 
-# **OpenTable Design Documents**
+# OpenTable Proposal
 
 + [Component Hierarchy] (component-hierarchy)
 + [MVP List] (mvp-list)
