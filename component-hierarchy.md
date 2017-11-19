@@ -19,7 +19,7 @@
 # Profile
  * Components:
    * ProfileShowContainer
-   * State: `restaurants, reservations, ratings, reviews`
+   * State: `restaurants, reservations, reviews`
 
 # Reservations
  * ReservationsFormContainer + ReservationForm
