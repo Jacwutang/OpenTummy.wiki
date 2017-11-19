@@ -11,8 +11,7 @@
 
 
 # NavBar
-
-    * Components:
+  * Components:
       * SessionButtonsContainer + SessionButtons
         * State: `session`
 
