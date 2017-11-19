@@ -97,10 +97,10 @@
 | column name    | data type     | details  |
 | ----------     | --------------|----------|
 |   id           | integer       |not null, primary key|  
-|   restaurant_id| integer      | not null, foreign key |
-|   user_id     | integer       |  not null, foreign key|
+|   restaurant_id| integer      | not null, foreign key, indexed |
+|   user_id     | integer       |  not null, foreign key, indexed|
 |   head_count   | integer        |  not null|
-|   time_slot_id | integer        |  not null, foreign key|
+|   time_slot_id | integer        |  not null, foreign key, indexed|
 | date           | date            | not null |
 
 
