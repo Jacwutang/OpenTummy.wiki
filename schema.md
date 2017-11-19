@@ -80,7 +80,7 @@
 | column name    | data type     | details  |
 | ----------     | --------------|----------|
 |   id           | integer       |not null, primary key|  
-|   restaurant_id| integer      | not null, foreign key |
+|  time          | integer      | not null             |
 
 
 
