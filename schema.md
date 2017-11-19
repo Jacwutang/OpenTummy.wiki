@@ -96,8 +96,7 @@
 |   restaurant_id| integer      | not null, foreign key, indexed |
 |   user_id     | integer       |  not null, foreign key, indexed|
 |   head_count   | integer        |  not null|
-|   time_slot_id | integer        |  not null, foreign key, indexed|
-| date           | date            | not null |
+|  slot           | datetime            | not null |
 
 
 ## `reviews `
@@ -108,7 +107,7 @@
 |   restaurant_id| integer      | not null, foreign key |
 |   user_id     | integer       |  not null, foreign key|
 |   head_count   | integer        |  not null|
-|   time_slot_id | integer        |  not null, foreign key|
+|   time_slot_id | datetime        |  not null, foreign key|
 | date           | date            | not null |
 
 ## `favorites`
