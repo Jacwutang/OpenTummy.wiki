@@ -54,11 +54,7 @@
 <td align="left">not null</td>
 </tr>
 
-<tr>
-<td align="left"><code>favorites_id</code></td>
-<td align="center">id</td>
-<td align="left">optional</td>
-</tr>
+
 
 
 </tbody>
