@@ -23,8 +23,7 @@
 # Session
 * SessionFormContainer + SessionForm
   * Route: `/#/login` and `/#/signup`
-  * State: `errors` and `loggedIn`
-     
+  * State: `errors`
 
 
 
