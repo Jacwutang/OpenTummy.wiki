@@ -16,19 +16,15 @@
         * State: `session`
 
 # Reservations
-  * Route `/#/profile`
-  * State: `reservations, restaurants`
-  * Components:
-    * ReservationIndexItem
-      * State: `reservations[:id]` `users[:id]`
-
+ * ReservationsFormContainer + ReservationForm
+  * Route `/#/restaurants/:restaurantId`
+  * State: `errors.reservationForm`
+  
 # Restaurants
  * `RestaurantsIndexContainer + RestaurantIndex`
    * Route `/#/restaurants/index`
-   * State: `restaurants`
-   * Components:
-     * RestaurantsIndexItem
-       * State: `restaurants`
+   * Components
+     * State: `restaurants`
 
 * `RestaurantsShowContainer + RestaurantShow`
    * Route `/#/restaurants/:restaurantId`
@@ -41,7 +37,7 @@
 
 * `RestaurantFormContainer + RestaurantForm `
      * Route `/#/restaurants/new`
-     * State: errors
+     * State: errors.restaurantForm
       
 
 # Favorites
