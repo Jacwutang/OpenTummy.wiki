@@ -75,7 +75,7 @@
 | open_time_id   | integer       | not null|
 |close_time_id   | integer       | not null|
 
-## `times `
+## `clock`
 
 | column name    | data type     | details  |
 | ----------     | --------------|----------|
