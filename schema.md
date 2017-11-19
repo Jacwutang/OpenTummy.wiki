@@ -76,7 +76,7 @@
 | max_people     | integer       | not null, api |
 | current_people | integer       | not null      |
 | num_times_booked| integer      | not null, api |
-| open_time_id   | integer       | not null. foreign key|
+| open_time_id   | integer       | not null, foreign key|
 |close_time_id   | integer       | not null, foreign key|
 | created_at     | datetime     | not null |
 | updated_at    | datetime | not null |
