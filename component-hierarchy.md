@@ -15,7 +15,10 @@
   * Components:
       * SessionButtonsContainer + SessionButtons
         * State: `session`
-
+# MainPage
+  depends on route
+   
+ 
 # UserProfile
  * Components:
    * UserProfileContainer
