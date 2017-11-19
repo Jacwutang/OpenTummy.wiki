@@ -65,17 +65,17 @@
 | column name    | data type     | details  |
 | ----------     | --------------|----------|
 |   id           | integer       |not null, primary key|  
-|   name         | string        | not null, api |
-|   address      | string        |  not null, api|
-|   city         | string        |  not null, api|
-|   state        | string        |  not null, api|
-| postal_code    | string        |  not null, api|
-|country         | string        |  not null, api|
-|price           | integer       | not null, api |
+|   name         | string        | not null |
+|   address      | string        |  not null|
+|   city         | string        |  not null|
+|   state        | string        |  not null|
+| postal_code    | string        |  not null|
+|country         | string        |  not null|
+|price           | integer       | not null |
 |image_url       | string        | optional |
 | max_people     | integer       | optional |
-| current_people | integer       | not null      |
-| num_times_booked| integer      | not null, api |
+| current_people | integer       | optional |
+| num_times_booked| integer      | optional |
 | created_at     | datetime     | not null |
 | updated_at    | datetime | not null |
 
