@@ -78,6 +78,8 @@
 | num_times_booked| integer      | not null, api |
 | open_time_id   | integer       | not null. foreign key|
 |close_time_id   | integer       | not null, foreign key|
+| created_at     | datetime     | not null |
+| updated_at    | datetime | not null |
 
 ## `slots`
 
@@ -85,7 +87,8 @@
 | ----------     | --------------|----------|
 |   id           | integer       |not null, primary key|  
 |  time          | integer      | not null             |
-
+| created_at     | datetime     | not null |
+| updated_at    | datetime | not null |
 
 
 ## `reservations `
@@ -97,7 +100,8 @@
 |   user_id     | integer       |  not null, foreign key, indexed|
 |   head_count   | integer        |  not null|
 |  slot           | datetime            | not null |
-
+| created_at     | datetime     | not null |
+| updated_at    | datetime | not null |
 
 ## `reviews `
 
@@ -105,10 +109,11 @@
 | ----------     | --------------|----------|
 |   id           | integer       |not null, primary key|  
 |   restaurant_id| integer      | not null, foreign key |
-|   user_id     | integer       |  not null, foreign key|
-|   head_count   | integer        |  not null|
-|   time_slot_id | datetime        |  not null, foreign key|
-| date           | date            | not null |
+|   author_id     | integer       |  not null, foreign key|
+| body            | text          | not null              |
+| rating          | integer        | not null      
+| created_at     | datetime     | not null |
+| updated_at    | datetime | not null |
 
 ## `favorites`
 
@@ -117,4 +122,5 @@
 |   id           | integer       |not null, primary key|  
 |   restaurant_id| integer      | not null, foreign key |
 |   user_id     | integer       |  not null, foreign key|
-
+| created_at     | datetime     | not null |
+| updated_at    | datetime | not null |
