@@ -23,7 +23,7 @@
       * State: `reservations[:id]` `users[:id]`
 
 # Restaurants
-  *RestaurantsIndexContainer + Restaurant
+ * RestaurantsIndexContainer + Restaurant
   * Route `/#/profile`
   * State: `restaurants` `users`
   * Components:
