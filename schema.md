@@ -63,5 +63,5 @@
 |   id           | integer       |not null, primary key|  
 |   name         | string        |          |
 |   address      | string        |          |
-|   city         |               |          |
+|   city         |  string             |          |
 |   state | string |    
