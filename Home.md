@@ -2,7 +2,7 @@ Welcome to the OpenTable wiki!
 
 # **OpenTable Design Documents**
 
-+ [Component Hierarchy] (wiki/component-hierarchy)
++ [Component Hierarchy] (#component-hierarchy)
 + MVP List
 
 + Routes
