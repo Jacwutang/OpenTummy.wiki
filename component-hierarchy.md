@@ -4,6 +4,7 @@
 # Functional Component Hierarchy
 * Root
   * App
+    * SessionForm
     * NavBar
     * MainPage
     * Footer
