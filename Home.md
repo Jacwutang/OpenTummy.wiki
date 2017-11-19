@@ -3,7 +3,7 @@ Welcome to the OpenTable wiki!
 # OpenTable Proposal
 # Live Demo
 
-+ Component Hierarchy 
++ [Component Hierarchy](https://www.google.com) 
 
 + MVP List
 
