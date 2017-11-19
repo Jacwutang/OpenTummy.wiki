@@ -56,9 +56,9 @@
 </tbody>
 </table>
 
-|column name    | data type     | details  |
+|**column name  **  | **data type **    |** details ** |
 | ----------    | --------------|----------|
-| test          | dfsf               |          |  
+|   test        | dfsf          |  sdaddsadds        |  
 |               |               |          |
 |               |               |          |
 |               |               |          |
