@@ -12,6 +12,8 @@ OpenTable, an OpenTable clone, is a social media application that allows users t
 **3. Hosting on Heroku**
 
 **4. Create and search restaurants**
+* Adequate styling
+* Smooth-bug-free navigation
 
 **5. Reservations**
 
