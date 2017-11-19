@@ -13,8 +13,12 @@
 
 # NavBar
   * Components:
-      * SessionButtonsContainer + SessionButtons + ProfileIndexContainer
+      * SessionButtonsContainer + SessionButtons
         * State: `session`
+#Profile
+ * Components:
+   * ProfileShowContainer
+   * State: `restaurants, reservations, ratings, reviews`
 
 # Reservations
  * ReservationsFormContainer + ReservationForm
