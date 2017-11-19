@@ -56,9 +56,11 @@
 </tbody>
 </table>
 
+## `Restaurants `
+
 | column name    | data type   | details  |
 | ----------    | --------------|----------|
-|   test        | dfsf          |  sdaddsadds        |  
+|   id      | integer          |  not null, primary key        |  
 |               |               |          |
 |               |               |          |
 |               |               |          |
