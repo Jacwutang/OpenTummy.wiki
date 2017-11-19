@@ -23,11 +23,18 @@
       * State: `reservations[:id]` `users[:id]`
 
 # Restaurants
+  *RestaurantsIndexContainer + Restaurant
   * Route `/#/profile`
-  * State: `restaurants`
+  * State: `restaurants` `users`
   * Components:
     * RestaurantsIndexItem
       * State: `restaurants[:id]` `users[:id]`
+ 
+  * RestaurantFormContainer + RestaurantForm 
+    * Route `/#/restaurants/new`
+    * State: errors
+    * 
+
 # Favorites
   * Route `/#/profile`
   * State: `favorites`
