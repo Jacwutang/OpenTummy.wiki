@@ -38,7 +38,7 @@
 
 * `RestaurantFormContainer + RestaurantForm `
      * Route `/#/restaurants/new`
-     * State: errors.restaurantForm
+     * State: `errors.restaurantForm`
       
 
 # Favorites
