@@ -16,9 +16,9 @@
       * SessionButtonsContainer + SessionButtons
         * State: `session`
 
-# Profile
+# UserProfile
  * Components:
-   * ProfileShowContainer
+   * UserProfileContainer
    * State: `restaurants, reservations, reviews`
 
 # Reservations
