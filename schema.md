@@ -61,12 +61,16 @@
 | column name    | data type     | details  |
 | ----------     | --------------|----------|
 |   id           | integer       |not null, primary key|  
-|   name         | string        | not null         |
-|   address      | string        |  not null         |
-|   city         | string        |  not null         |
-|   state        | string        |  not null         |
-| postal_code    | string        |  not null         |
-|country         | string        |  not null         |
-|price           | integer       | not null |
+|   name         | string        | not null, api |
+|   address      | string        |  not null, api|
+|   city         | string        |  not null, api|
+|   state        | string        |  not null, api|
+| postal_code    | string        |  not null, api|
+|country         | string        |  not null, api|
+|price           | integer       | not null, api |
 |image_url       | string        |          |
-| max_people     | integer       | not null |
+| max_people     | integer       | not null, api |
+| num_times_booked| integer      | not null, api |
+
+
+
