@@ -68,6 +68,7 @@
 |country         | string        |  not null|
 |price           | integer       | not null |
 |image_url       | string        | optional |
+| owner_id       | integer       | not null, foreign key |
 | max_people     | integer       | optional |
 | current_people | integer       | optional |
 | num_times_booked| integer      | optional |
