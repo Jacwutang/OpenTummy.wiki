@@ -16,7 +16,7 @@
       * SessionButtonsContainer + SessionButtons
         * State: `session`
 # MainPage
-  depends on route
+  
    
  
 # UserProfile
@@ -41,8 +41,8 @@
    * State: `restaurants`
    * Components:
      * RestaurantsShowItem
-       * State: `restaurants[:id]`
-     * ReservationsForm
+       * State: `restaurants[:id]`, `restaurants[:num_times_booked]`
+     * ReservationsFormContainer
        * State: `errors.reservationForm`
   
 
