@@ -99,7 +99,8 @@
 |   restaurant_id| integer      | not null, foreign key, indexed |
 |   user_id     | integer       |  not null, foreign key, indexed|
 |   head_count   | integer        |  not null|
-|  slot           | datetime            | not null |
+|  date          | date          | not null |
+| time_id        | integer      | not null |
 | created_at     | datetime     | not null |
 | updated_at    | datetime | not null |
 
