@@ -79,7 +79,7 @@
 | open_time_id   | integer       | not null. foreign key|
 |close_time_id   | integer       | not null, foreign key|
 
-## `clock`
+## `slots`
 
 | column name    | data type     | details  |
 | ----------     | --------------|----------|
