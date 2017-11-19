@@ -24,16 +24,16 @@
 
 # Restaurants
  * RestaurantsIndexContainer + Restaurant
-  * Route `/#/profile`
-  * State: `restaurants` `users`
-  * Components:
-    * RestaurantsIndexItem
-      * State: `restaurants[:id]` `users[:id]`
+   * Route `/#/profile`
+   * State: `restaurants` `users`
+   * Components:
+     * RestaurantsIndexItem
+       * State: `restaurants[:id]` `users[:id]`
  
   * RestaurantFormContainer + RestaurantForm 
-    * Route `/#/restaurants/new`
-    * State: errors
-    * 
+     * Route `/#/restaurants/new`
+     * State: errors
+      
 
 # Favorites
   * Route `/#/profile`
