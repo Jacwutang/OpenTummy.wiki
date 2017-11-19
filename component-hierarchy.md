@@ -5,7 +5,7 @@
 * Root
   * App
     * NavBar
-    * Reservation
+    * Profile
     * Footer
     * SessionForm
 
