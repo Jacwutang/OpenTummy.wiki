@@ -3,16 +3,16 @@ Welcome to the OpenTable wiki!
 # OpenTable Proposal
 # Live Demo
 
-+ [Component Hierarchy](https://www.google.com) 
++ [Component Hierarchy](component-hierarchy) 
 
-+ MVP List
++ [MVP List](mvp-list)
 
-+ Routes
++ [Routes](routes)
 
-+ Sample State
++ [Sample State](sample-state)
 
-+ Schema
++ [Schema](schema)
 
-+ Wireframes
++ [Wireframes](wireframes)
 
 
