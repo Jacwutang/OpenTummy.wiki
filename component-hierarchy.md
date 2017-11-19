@@ -15,8 +15,10 @@
     * Components:
       * SessionButtonsContainer + SessionButtons
         * State: `session`
+
+#Reservation
 * Reservation
-  * Components:
+   * Components:
     * 
 
 
