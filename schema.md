@@ -67,6 +67,7 @@
 | postal_code    | string        |  not null|
 |country         | string        |  not null|
 |price           | integer       | not null |
+| category       | string        | optional |
 |image_url       | string        | optional |
 | owner_id       | integer       | not null, foreign key |
 | max_people     | integer       | optional |
