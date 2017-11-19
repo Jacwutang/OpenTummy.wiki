@@ -22,7 +22,7 @@
 # UserProfile
  * Components:
    * UserProfileContainer
-   * State: `restaurants, reservations, reviews`
+   * State: `restaurants[:user_id], reservations[:user_id], reviews[:user_id]`
 
 # Reservations
  * ReservationsFormContainer + ReservationForm
