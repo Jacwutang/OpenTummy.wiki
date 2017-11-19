@@ -72,8 +72,8 @@
 | max_people     | integer       | not null, api |
 | current_people | integer       | not null      |
 | num_times_booked| integer      | not null, api |
-| open_time_id   | integer       | not null|
-|close_time_id   | integer       | not null|
+| open_time_id   | integer       | not null. foreign key|
+|close_time_id   | integer       | not null, foreign key|
 
 ## `clock`
 
@@ -92,6 +92,6 @@
 |   restaurant_id| integer      | not null, foreign key |
 |   user_id     | integer       |  not null, foreign key|
 |   head_count   | integer        |  not null|
-|   time_slot_id | integer        |  not null|
+|   time_slot_id | integer        |  not null, foreign key|
 | date           | date            | not null |
 
