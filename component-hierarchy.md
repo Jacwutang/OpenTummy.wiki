@@ -18,8 +18,8 @@
 
 # Reservations
  * ReservationsFormContainer + ReservationForm
-  * Route `/#/restaurants/:restaurantId`
-  * State: `errors.reservationForm`
+   * Route `/#/restaurants/:restaurantId`
+   * State: `errors.reservationForm`
   
 # Restaurants
  * `RestaurantsIndexContainer + RestaurantIndex`
