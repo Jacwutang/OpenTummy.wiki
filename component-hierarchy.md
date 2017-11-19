@@ -5,9 +5,9 @@
 * Root
   * App
     * NavBar
-    * Profile
+    * MainPage
     * Footer
-    * SessionForm
+    
 
 
 # NavBar
