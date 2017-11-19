@@ -34,7 +34,7 @@
      * RestaurantsShowItem
        * State: `restaurants[:id]`
      * ReservationsForm
-       * State: `errors.reservation`
+       * State: `errors.reservationForm`
   
 
 
