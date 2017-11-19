@@ -20,12 +20,12 @@ OpenTable, an OpenTable clone, is a social media application that allows users t
 * Adequate styling
 * Smooth-bug-free navigation
 * Users can make reservations
-* Reservations should not collide (time and size)
+* Reservations appear on User's dashboard
 
 **6. Ratings/reviews**
 * Adequate styling
 * Smooth-bug-free navigation
-* Allow registered users to rate and review restaurants they have visited
+* Allow logged in users to rate and review restaurants they have visited
 
 **7. Favorites**
 * Adequate styling
