@@ -63,5 +63,10 @@
 |   id           | integer       |not null, primary key|  
 |   name         | string        |          |
 |   address      | string        |          |
-|   city         |  string             |          |
-|   state | string |    
+|   city         | string        |          |
+|   state        | string        |          |
+| postal_code    | string        |          |
+|country         | string        |          |
+|price           | integer       |          |
+|image_url       | string        |          |
+
