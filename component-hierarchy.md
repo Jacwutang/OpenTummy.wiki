@@ -12,7 +12,7 @@
 
 # NavBar
   * Components:
-      * SessionButtonsContainer + SessionButtons + GreetingContainer
+      * SessionButtonsContainer + SessionButtons + ProfileIndexContainer
         * State: `session`
 
 # Reservations
