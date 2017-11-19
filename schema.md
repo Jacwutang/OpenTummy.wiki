@@ -61,12 +61,12 @@
 | column name    | data type     | details  |
 | ----------     | --------------|----------|
 |   id           | integer       |not null, primary key|  
-|   name         | string        |          |
-|   address      | string        |          |
-|   city         | string        |          |
-|   state        | string        |          |
-| postal_code    | string        |          |
-|country         | string        |          |
-|price           | integer       |          |
+|   name         | string        | not null         |
+|   address      | string        |  not null         |
+|   city         | string        |  not null         |
+|   state        | string        |  not null         |
+| postal_code    | string        |  not null         |
+|country         | string        |  not null         |
+|price           | integer       | not null |
 |image_url       | string        |          |
-
+| max_people     | integer       | not null |
