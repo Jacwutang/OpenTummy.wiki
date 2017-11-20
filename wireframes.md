@@ -14,6 +14,12 @@
 
 <hr/>
 
-# Restaurant Form ![](https://github.com/Jacwutang/wireframes/blob/master/RestaurantsForm.jpg)
+# Restaurant Form ![](https://github.com/Jacwutang/wireframes/blob/master/RestaurantForm.jpg)
 
 <hr/>
+
+# Restaurant Search ![](https://github.com/Jacwutang/wireframes/blob/master/RestaurantsSearch.jpg)
+
+<hr/>
+
+# Review form ![](https://github.com/Jacwutang/wireframes/blob/master/ReviewsForm.jpg)
