@@ -30,7 +30,7 @@
 
  
  ## Favorites
-    * POST   ` /api/favorites` - favorite a restaurant  
+    * POST   ` /api/favorites/` - favorite a restaurant  
     * DELETE `/api/favorites/:favoriteId` - unfavorite a restaurant
     
 
