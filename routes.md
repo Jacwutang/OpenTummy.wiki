@@ -3,7 +3,7 @@
 # HTML
  * GET / StaticPagesController#root
 
-**API Endpoints**
+# API Endpoints
  ## users
     * POST` /api/users` -sign up
  ## session
