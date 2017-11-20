@@ -10,24 +10,24 @@
     * POST `/api/session` - login
     * DELETE `/api/session` - logout
 
- ## Reservations
+ ## reservations
     * POST `/api/reservations `- create reservation
     * PATCH `/api/reservations/:reservationId` - edit reservation (currentUser only)
     * DELETE  `/api/reservations/:reservationId` - delete reservation
 
- ## Restaurants
+ ## restaurants
     * GET `/api/restaurants` - returns restaurant
     * POST `/api/restaurants` - create restaurant
     * PATCH `/api/restaurants/:restaurantId` - edits restaurant 
     * DELETE` /api/restaurants/:restaurantId` - delete restaurant
 
- ## Reviews
+ ## reviews
     * POST `/api/reviews/` - create review 
     * PATCH `/api/review/:reviewId` - edits Review (currentUser only)
     * DELETE `/api/reviews/:reviewId` - delete review (currentUser only)
 
  
- ## Favorites
+ ## favorites
     * POST   ` /api/favorites/` - favorite a restaurant  
     * DELETE `/api/favorites/:favoriteId` - unfavorite a restaurant
     
