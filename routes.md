@@ -25,11 +25,12 @@
  ## Reviews
     * GET `/api/review/` - returns Review
     * POST `/api/reviews/` - create review 
-    * PATCH `/api/review/:reviewId` - edits Review
-    * DELETE `/api/reviews/:reviewId` - delete review
+    * PATCH `/api/review/:reviewId` - edits Review (currentUser only)
+    * DELETE `/api/reviews/:reviewId` - delete review (currentUser only)
+
  
  ## Favorites
-    * POST   ` /api/favorites` - favorite a restaurant
+    * POST   ` /api/favorites` - favorite a restaurant  
     * DELETE `/api/favorites/:favoriteId` - unfavorite a restaurant
     
 
