@@ -11,19 +11,23 @@
     * DELETE `/api/session` - logout
 
  ## Reservations
-    * POST `/api/reservations/new `- create reservation
+    * GET `/api/reservations` - returns reservation (currentUser only)
+    * POST `/api/reservations `- create reservation
     * DELETE  `/api/reservations/:reservationId` - delete reservation
 
  ## Restaurants
-    * POST `/api/restaurants/new` - create restaurant
+    * GET `/api/restaurants` - returns restaurant
+    * POST `/api/restaurants` - create restaurant
     * DELETE` /api/restaurants/:restaurantId` - delete restaurant
 
  ## Reviews
-    * POST /api/reviews/new  - create review 
-    * DELETE /api/reviews/:reviewId - delete review
+    * GET` /api/review/` - returns Review
+    * POST `/api/reviews/` - create review 
+    * DELETE `/api/reviews/:reviewId` - delete review
  
  ## Favorites
-    * POST    /api/favorites/new
-    * DELETE /api/favorites/:favoriteId
+    * POST   ` /api/favorites` - favorite a restaurant
+    * DELETE `/api/favorites/:favoriteId` - unfavorite a restaurant
+    
 
     
