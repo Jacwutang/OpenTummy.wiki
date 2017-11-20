@@ -65,7 +65,11 @@
   * Components:
     * ReservationIndexItem
       * State: `reviews[:id]` `users[:id]`
-
+  * ReviewForm
+    * Route` /#/restaurants/:restaurantId/review`
+    * Components: 
+      * ReviewForm
+     
 
 
 
