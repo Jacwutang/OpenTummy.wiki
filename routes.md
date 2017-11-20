@@ -11,7 +11,11 @@
     * DELETE `/api/session` - logout
 
  ## Reservations
-    * POST /api/reservations - create reservation
-    * DELETE  /api/reservations - delete reservation
+    * POST `/api/reservations/new `- create reservation
+    * DELETE  `/api/reservations/:reservationId` - delete reservation
+
+ ## Restaurants
+    * POST `/api/restaurants/new` - create restaurant
+    * DELETE` /api/restaurants/:restaurantId` - delete restaurant
 
     
