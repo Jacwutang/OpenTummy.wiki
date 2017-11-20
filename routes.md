@@ -32,4 +32,16 @@
     * DELETE `/api/favorites/:favoriteId` - unfavorite a restaurant
     
 
+# Frontend Routes
+* /login
+* /signup
+* /users/:userId - user profile
+
+* /restaurants/index/:location - show all restaurants in location
+* /restaurants/new - create a restaurant
+* /restaurants/:restaurantId - show a restaurant
+* /restaurants/:restaurantId/edit  - edit a restaurant
+
+
+
     
