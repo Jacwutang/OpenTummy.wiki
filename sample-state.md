@@ -25,7 +25,7 @@
     state: 'CA'
     image_url: 'google.com/images'
     },
-    reviews{
+    reviews: {
     1:{
      id: 1,
      user_id: 1,
@@ -34,12 +34,26 @@
     }
    },
    
-   favorites{
+   favorites: {
    1: {
      id: 1,
      user_id: 1
      restaurant_id: 1
    }
+  },
+  session: {
+    currentUser:{
+     id: 1,
+     username: 1,
+     img_url: 'www.com'
+    }
+  },
+  errors: {
+    login: ["Incorrect username/password combo"] 
+    reviewForm: ["Review body can't be blank"],
+    restaurantForm: ["Please fill in all required fields"]
   }
+
+
 }
 ```
