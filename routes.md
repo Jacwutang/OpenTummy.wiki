@@ -12,7 +12,7 @@
 
  ## reservations
     * POST `/api/reservations `- create reservation
-    * PATCH `/api/reservations/:reservationId` - edit reservation (currentUser only)
+    * PATCH `/api/reservations/:reservationId` - edit reservation 
     * DELETE  `/api/reservations/:reservationId` - delete reservation
 
  ## restaurants
@@ -23,8 +23,8 @@
 
  ## reviews
     * POST `/api/reviews/` - create review 
-    * PATCH `/api/review/:reviewId` - edits Review (currentUser only)
-    * DELETE `/api/reviews/:reviewId` - delete review (currentUser only)
+    * PATCH `/api/review/:reviewId` - edits Review 
+    * DELETE `/api/reviews/:reviewId` - delete review 
 
  
  ## favorites
