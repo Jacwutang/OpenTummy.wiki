@@ -50,6 +50,7 @@
 * `RestaurantFormContainer + RestaurantForm `
      * Route `/#/restaurants/new`
      * State: `errors.restaurantForm`
+
       
 
 # Favorites
@@ -69,6 +70,7 @@
     * Route` /#/restaurants/:restaurantId/review`
     * Components: 
       * ReviewForm
+        * State: `users[:id] and restaurants[:id]`
      
 
 
