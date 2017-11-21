@@ -5,8 +5,9 @@
 
 # API Endpoints
  ## users
-    * POST` /api/users` -sign up
- ## session
+    * POST` /api/users` - sign up
+    * GET `/api/users/:id` - user's profile
+## session
     * POST `/api/session` - login
     * DELETE `/api/session` - logout
 
@@ -30,6 +31,8 @@
  ## favorites
     * POST   ` /api/favorites/` - favorite a restaurant  
     * DELETE `/api/favorites/:favoriteId` - unfavorite a restaurant
+
+
     
 
 # Frontend Routes
