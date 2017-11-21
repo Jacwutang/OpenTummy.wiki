@@ -1,12 +1,7 @@
 ``` javascript
 {
  entities: {
-  users: {
-    1: {
-      id: 1,
-      username: 'bob'
-      img_url: 'google.com'
-    },
+  
    reservations:{
    1: {
      id: 1,
