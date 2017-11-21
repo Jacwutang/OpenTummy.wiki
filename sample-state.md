@@ -29,7 +29,8 @@
      restaurant_id: 1
    }
   },
-  session: {
+  
+   session: {
     currentUser:{
      id: 1,
      username: 1,
