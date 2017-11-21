@@ -2,16 +2,7 @@
 {
  entities: {
   
-   reservations:{
-   1: {
-     id: 1,
-     user_id: 1,
-     restaurant_id: 1,
-     time_slot: 5
-     }
-
-   },
-   restaurants:{
+  restaurants:{
     1: {
     id: 1,
     name: 'Mcdonalds'
