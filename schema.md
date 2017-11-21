@@ -70,9 +70,7 @@
 | category       | string        | optional |
 |image_url       | string        | optional |
 | owner_id       | integer       | not null, foreign key |
-| max_people     | integer       | optional |
-| current_people | integer       | optional |
-| num_times_booked| integer      | optional |
+| max_reservations | integer       | optional |
 | created_at     | datetime     | not null |
 | updated_at    | datetime | not null |
 
