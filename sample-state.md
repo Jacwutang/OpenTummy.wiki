@@ -10,6 +10,7 @@
     country: 'USA'
     state: 'CA'
     image_url: 'google.com/images'
+    num_times_booked_today: 10
     },
     reviews: {
     1:{
