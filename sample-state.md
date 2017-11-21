@@ -2,7 +2,7 @@
 {
  entities: {
   
-  restaurants:{
+    restaurants:{
     1: {
     id: 1,
     name: 'Mcdonalds'
@@ -12,6 +12,7 @@
     image_url: 'google.com/images'
     num_times_booked_today: 10
     },
+    
     reviews: {
     1:{
      id: 1,
