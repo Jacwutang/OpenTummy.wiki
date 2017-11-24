@@ -68,7 +68,7 @@
 |country         | string        |  not null|
 |price           | integer       | not null |
 | category       | string        | optional |
-|image_url       | string        | optional |
+|image_urls       | string        | optional, array, default: [] |
 | owner_id       | integer       | optional, foreign key |
 | max_reservations | integer       | optional |
 | created_at     | datetime     | not null |
