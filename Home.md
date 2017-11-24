@@ -1,7 +1,7 @@
 Welcome to the OpenTable wiki!
 
 # OpenTable Proposal
-# Live Demo
+# [Live Demo](https://opentummy.herokuapp.com/#/) 
 
 + [Component Hierarchy](component-hierarchy) 
 
