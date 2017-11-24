@@ -69,7 +69,7 @@
 |price           | integer       | not null |
 | category       | string        | optional |
 |image_url       | string        | optional |
-| owner_id       | integer       | not null, foreign key |
+| owner_id       | integer       | optional, foreign key |
 | max_reservations | integer       | optional |
 | created_at     | datetime     | not null |
 | updated_at    | datetime | not null |
