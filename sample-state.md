@@ -11,6 +11,7 @@
     state: 'CA'
     image_url: 'google.com/images'
     },
+    allIds: [1]
     
     reviews: {
     1:{
