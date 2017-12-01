@@ -21,7 +21,7 @@ User's can make Reservations while they're browsing a particular restaurant. The
 There are several challenging aspects of this feature. The first one is requiring a logged in user in order to make reservations. If a user has already made an reservation, then the reservation form will present the option of editing the reservation, otherwise it will prompt the user to book a reservation.
 
 case 1: ![](https://puu.sh/yxvfH/382dc46b52.png)
-
+---------------------------------------------------------------------------------------------------------------------------
 case 2: ![](https://puu.sh/yxvgl/2d588a67ac.png)
 
 The url location is used to determine whether to show the 'Edit Reservation' or 'Book a Reservation' option. Any particular Restaurant's page will contain a wildcard parameter in the url `localhost:3000/restaurants/:restaurant_id`. The `restaurant_id` can be used to associate a `reservation's` and a` user's` details
