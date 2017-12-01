@@ -47,14 +47,14 @@ As a User types, the query is sent to the database. One keystroke at a time.
 <br/>
  `handleInput(e, query){
 
-        `this.setState({query: e.target.value });`
+        this.setState({query: e.target.value });
       
-        `this.findMatches();`
+        this.findMatches();
 
         
-        `$('.search-bar').css('display','block');`
+        $('.search-bar').css('display','block');
 
-    `}``
+    `}`
 
 
 
