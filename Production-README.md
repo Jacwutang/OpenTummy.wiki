@@ -20,9 +20,12 @@ User's can make Reservations while they're browsing a particular restaurant. The
 2) ### Explore Restaurants
 Feel free to browse through OpenTummy's culinary partners. Search by Location (only San Francisco, Chicago, and New York markets are currently featured).
 
+![](http://g.recordit.co/7luygq64AU.gif)
 
 
-Want to add your own Restaurant to OpenTummy? Become a partner with us by registering your restaurant.
+
+
+### Want to add your own Restaurant to OpenTummy? Become a partner with us by registering your restaurant.
 
 
 
