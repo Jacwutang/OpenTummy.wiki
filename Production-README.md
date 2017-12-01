@@ -37,7 +37,7 @@ The url location is used to determine whether to show the 'Edit Reservation' or 
 
 
 
-`## 2)  Explore Restaurants`
+## 2)  Explore Restaurants
 `Feel free to browse through OpenTummy's culinary partners. Search by Location (only San Francisco, Chicago, and New York markets are currently featured).`
 
 
