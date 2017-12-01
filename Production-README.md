@@ -24,7 +24,7 @@ case 1: ![](https://puu.sh/yxvfH/382dc46b52.png)
 ---------------------------------------------------------------------------------------------------------------------------
 case 2: ![](https://puu.sh/yxvgl/2d588a67ac.png)
 
-The url location is used to determine whether to show the 'Edit Reservation' or 'Book a Reservation' option. Any particular Restaurant's page will contain a wildcard parameter in the url `localhost:3000/restaurants/:restaurant_id`. The `restaurant_id` can be used to associate a `reservation's` and a` user's` details
+The url location is used to determine whether to show the 'Edit Reservation' or 'Book a Reservation' option. Any particular Restaurant's page will contain a wildcard parameter in the url `localhost:3000/restaurants/:restaurant_id`. The `restaurant_id` can be used to associate a `reservation's` and a `user's` details.
    
   `let resValues = Object.values(state.session.currentUser.reservations);`
 
@@ -41,7 +41,7 @@ The url location is used to determine whether to show the 'Edit Reservation' or 
 Feel free to browse through OpenTummy's culinary partners. Search by Location (only San Francisco, Chicago, and New York markets are currently featured).
 
 
-`![](http://g.recordit.co/7luygq64AU.gif)`
+![](http://g.recordit.co/7luygq64AU.gif)
 <hr/>
 `As a User types, the query is sent to the database. One keystroke at a time.`
 <br/>
