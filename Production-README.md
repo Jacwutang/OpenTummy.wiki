@@ -64,5 +64,7 @@ As a User types, the query is sent to the database. One keystroke at a time.
 
 
 
-Additional Features:
+Additional Features (To be implemented):
+1) Expand search parameters to search restaurants by address, price, reviews.
+2) Rating and Reviews for restaurants.
 
