@@ -2,7 +2,7 @@
 
 <br/>
 
-**OpenTummy is inspired by OpenTable, a popular Restaurant Restaurant application connecting people and good food.**
+**OpenTummy is inspired by OpenTable, a popular Restaurant application connecting people and good food.**
 ![](https://puu.sh/yxt8j/c3bebecd79.png)
 Check it out https://opentummy.herokuapp.com/#/
 
