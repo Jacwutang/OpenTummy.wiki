@@ -25,6 +25,15 @@ case 1: ![](https://puu.sh/yxvfH/382dc46b52.png)
 case 2: ![](https://puu.sh/yxvgl/2d588a67ac.png)
 
 The url location is used to determine whether to show the 'Edit Reservation' or 'Book a Reservation' option. Any particular Restaurant's page will contain a wildcard parameter in the url `localhost:3000/restaurants/:restaurant_id`. The `restaurant_id` can be used to associate a `reservation's` and a` user's` details
+`let resValues = Object.values(state.session.currentUser.reservations);
+
+
+   var permittedValues = _.map(resValues, 'restaurant_id');
+
+   var permittedValuesToString = permittedValues.map(value => value.toString());
+
+   const formType = permittedValuesToString.includes(ownProps.match.params.restId)? 'Edit this Reservation': 'Book this Restaurant' `
+
 
 
 ## 2)  Explore Restaurants
