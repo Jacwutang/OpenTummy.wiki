@@ -27,7 +27,7 @@ Feel free to browse through OpenTummy's culinary partners. Search by Location (o
 
 
 ### Want to add your own Restaurant to OpenTummy? Become a partner with us by registering your restaurant.
-http://g.recordit.co/dtKlOkpW3x.gif
+![](http://g.recordit.co/dtKlOkpW3x.gif)
 
 
 
