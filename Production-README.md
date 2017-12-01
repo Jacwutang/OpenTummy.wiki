@@ -45,7 +45,7 @@ Feel free to browse through OpenTummy's culinary partners. Search by Location (o
 <hr/>
 As a User types, the query is sent to the database. One keystroke at a time.
 <br/>
-`handleInput(e, query){`
+` `handleInput(e, query){`
 
         `this.setState({query: e.target.value });`
       
@@ -54,7 +54,7 @@ As a User types, the query is sent to the database. One keystroke at a time.
         
         `$('.search-bar').css('display','block');`
 
-    `}`
+    `}``
 
 
 
