@@ -4,7 +4,7 @@
 
 OpenTummy is inspired by OpenTable, a popular Restaurant Restaurant application connecting people and good food.
 ![](https://puu.sh/yxt8j/c3bebecd79.png)
-https://opentummy.herokuapp.com/#/
+Check it out https://opentummy.herokuapp.com/#/
 
 ## Technologies Used
 - OpenTummy uses Ruby on Rails as the backend, Postgresql as the database, and React-Redux as the frontend. 
