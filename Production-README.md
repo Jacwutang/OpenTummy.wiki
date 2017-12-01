@@ -10,14 +10,14 @@ Check it out https://opentummy.herokuapp.com/#/
 - OpenTummy uses Ruby on Rails as the backend, Postgresql as the database, and React-Redux as the frontend. 
 
 
-## Core Features
+# Core Features
 
-1) ### Make Reservations
+## 1) Make Reservations
 User's can make Reservations while they're browsing a particular restaurant. The reservation is automatically added to the User's profile upon completion.
 ![](http://g.recordit.co/nUdbWtILrj.gif)
 
 
-2) ### Explore Restaurants
+## 2)  Explore Restaurants
 Feel free to browse through OpenTummy's culinary partners. Search by Location (only San Francisco, Chicago, and New York markets are currently featured).
 
 ![](http://g.recordit.co/7luygq64AU.gif)
