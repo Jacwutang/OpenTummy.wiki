@@ -42,10 +42,10 @@ Feel free to browse through OpenTummy's culinary partners. Search by Location (o
 
 
 `![](http://g.recordit.co/7luygq64AU.gif)`
-`<hr/>`
+<hr/>
 `As a User types, the query is sent to the database. One keystroke at a time.`
-`<br/>`
-``handleInput(e, query){`
+<br/>
+`handleInput(e, query){`
 
         `this.setState({query: e.target.value });`
       
@@ -54,7 +54,7 @@ Feel free to browse through OpenTummy's culinary partners. Search by Location (o
         
         `$('.search-bar').css('display','block');`
 
-    `}``
+    `}`
 
 
 
