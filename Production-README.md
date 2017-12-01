@@ -64,4 +64,5 @@ As a User types, the query is sent to the database. One keystroke at a time.
 
 
 
-Code snippets to highlight your best code (markdown code snippets, NOT screenshots)
+Additional Features:
+
