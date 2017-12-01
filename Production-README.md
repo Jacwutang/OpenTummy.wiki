@@ -30,9 +30,10 @@ The url location is used to determine whether to show the 'Edit Reservation' or 
 ## 2)  Explore Restaurants
 Feel free to browse through OpenTummy's culinary partners. Search by Location (only San Francisco, Chicago, and New York markets are currently featured).
 
-As a User types, the query is sent to the database. One keystroke at a time.
-![](http://g.recordit.co/7luygq64AU.gif)
 
+![](http://g.recordit.co/7luygq64AU.gif)
+<hr/>
+As a User types, the query is sent to the database. One keystroke at a time.
 `handleInput(e, query){
 
         this.setState({query: e.target.value });
