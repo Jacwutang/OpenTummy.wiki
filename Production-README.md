@@ -41,7 +41,7 @@ As a User types, the query is sent to the database. One keystroke at a time.
       
         this.findMatches();
 
-        // var bool = true;
+        
         $('.search-bar').css('display','block');
 
     }`
