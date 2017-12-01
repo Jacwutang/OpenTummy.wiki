@@ -15,8 +15,7 @@ Check it out https://opentummy.herokuapp.com/#/
 1) ### Make Reservations
 User's can make Reservations while they're browsing a particular restaurant. The reservation is automatically added to the User's profile upon completion.
 
-![](http://recordit.co/UOCAIcz4M3)
-
+![](http://g.recordit.co/UOCAIcz4M3.gif)
 
 
 2) ### Explore Restaurants
