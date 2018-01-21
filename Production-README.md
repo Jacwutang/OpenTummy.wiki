@@ -4,7 +4,7 @@
 
 **OpenTummy is inspired by OpenTable, a popular Restaurant and Dining application connecting people and good food.**
 <br/>
-![](https://puu.sh/z65Zd/4dd0f41354.png)
+![](https://puu.sh/yTS5D/04ce7de4a9.png)
 <br/>
 Check it out: [Live Demo](https://opentummy.herokuapp.com/#/)
 
