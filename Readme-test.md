@@ -9,7 +9,7 @@
 ![home](http://puu.sh/z64Ts/f28a0ca0db.png)
 
 <br/>
-Check it out https://opentummy.herokuapp.com/#/
+Check it out [https://opentummy.herokuapp.com/#/](https://opentummy.herokuapp.com/#/)
 
 ## Technologies Used
 - OpenTummy uses Ruby on Rails as the backend, PostgreSQL as the database, and React-Redux on the frontend. 
