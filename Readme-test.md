@@ -10,7 +10,7 @@
 Check it out https://opentummy.herokuapp.com/#/
 
 ## Technologies Used
-- OpenTummy uses Ruby on Rails as the backend, Postgresql as the database, and React-Redux as the frontend. 
+- OpenTummy uses Ruby on Rails as the backend, PostgreSQL as the database, and React-Redux on the frontend. 
 
 
 # Core Features
